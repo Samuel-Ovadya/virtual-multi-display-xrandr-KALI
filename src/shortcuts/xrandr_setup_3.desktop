@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Kali - 3 Display Setup
+Comment=Configure 3 Full HD virtual display(s) for X11
+Exec=/opt/kali-virtual-display-manager/xrandr_setup_3.sh
+Icon=preferences-desktop-display
+Terminal=true
+Categories=Utility;
+StartupNotify=false

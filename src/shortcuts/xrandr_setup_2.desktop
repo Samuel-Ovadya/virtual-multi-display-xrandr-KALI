@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Kali - 2 Display Setup
+Comment=Configure 2 Full HD virtual display(s) for X11
+Exec=/opt/kali-virtual-display-manager/xrandr_setup_2.sh
+Icon=preferences-desktop-display
+Terminal=true
+Categories=Utility;
+StartupNotify=false
